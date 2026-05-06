@@ -24,10 +24,10 @@
 
                 <div class="carousel-inner">
                     <div class="carousel-item active">
-                        <img src="{{ asset('images/latar/flower2.png') }}" class="d-block w-100">
+                        <img src="{{ asset('images/baner/corousel1.jpeg') }}" class="d-block w-100">
                     </div>
                     <div class="carousel-item">
-                        <img src="{{ asset('images/latar/flower2.png') }}" class="d-block w-100">
+                        <img src="{{ asset('images/baner/corousel2.jpeg') }}" class="d-block w-100">
                     </div>
                 </div>
 
@@ -66,7 +66,7 @@
             <!-- CARD -->
             <div class="col-md-3">
                 <div class="card shadow-sm h-100 border-0">
-                    <img src="../../image/flower2.png">
+                    <img src="{{ asset('images/latar/flower2.png') }}">
 
                     <div class="card-body text-center">
                         <h6 class="fw-semibold">Bouquet Mawar</h6>
@@ -81,7 +81,7 @@
             <!-- CARD -->
             <div class="col-md-3">
                 <div class="card shadow-sm h-100 border-0">
-                    <img src="../../image/flower2.png">
+                    <img src="{{ asset('images/latar/flower2.png') }}">
 
                     <div class="card-body text-center">
                         <h6 class="fw-semibold">Bouquet Tulip</h6>
@@ -96,7 +96,7 @@
             <!-- CARD -->
             <div class="col-md-3">
                 <div class="card shadow-sm h-100 border-0">
-                    <img src="../../image/flower2.png">
+                    <img src="{{ asset('images/latar/flower2.png') }}">
 
                     <div class="card-body text-center">
                         <h6 class="fw-semibold">Bouquet Mix</h6>
@@ -111,7 +111,7 @@
             <!-- CARD -->
             <div class="col-md-3">
                 <div class="card shadow-sm h-100 border-0">
-                    <img src="../../image/flower2.png">
+                    <img src="{{ asset('images/latar/flower2.png') }}">
 
                     <div class="card-body text-center">
                         <h6 class="fw-semibold">Bouquet Premium</h6>
@@ -147,6 +147,7 @@
 
 /* ===== CARD ===== */
 .card {
+    background-color: #a2ae6a;
     border-radius: 14px;
     overflow: hidden;
     transition: 0.3s;

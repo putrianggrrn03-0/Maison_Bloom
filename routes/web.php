@@ -26,6 +26,9 @@ Route::get('/user/home', fn() => view('user.home'))->name('user.home');
 Route::get('/user/product', fn() => view('user.product'))->name('user.product');
 Route::get('/user/riwayat', fn() => view('user.riwayat'))->name('user.riwayat');
 Route::get('/user/keranjang', fn() => view('user.keranjang'))->name('user.keranjang');
+Route::get('/payment', function () {
+    return view('user.payment');
+})->name('payment');
 
 Route::prefix('admin')->group(function () {
 

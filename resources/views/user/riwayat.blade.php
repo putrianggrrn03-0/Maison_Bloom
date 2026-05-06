@@ -4,7 +4,7 @@
 
 <div class="history-container container mt-5">
 
-    <h2 class="history-title mb-4">Riwayat Pesanan</h2>
+    <h2 class="history-title d-flex justify-content-center mb-4">Riwayat Pesanan</h2>
 
     <!-- ORDER -->
     <div class="order-card">

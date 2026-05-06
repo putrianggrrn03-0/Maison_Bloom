@@ -40,7 +40,7 @@
         <div class="product-card">
 
             <div class="product-img">
-                <img src="{{ asset('images/produk/buket1.jpg') }}">
+                <img src="{{ asset('images/latar/flower2.png') }}">
             </div>
 
             <div class="p-3">
@@ -76,7 +76,7 @@
         <div class="product-card">
 
             <div class="product-img">
-                <img src="{{ asset('images/produk/buket1.jpg') }}">
+                <img src="{{ asset('images/latar/flower2.png') }}">
             </div>
 
             <div class="p-3">
@@ -110,7 +110,7 @@
         <div class="product-card">
 
             <div class="product-img">
-                <img src="{{ asset('images/produk/buket1.jpg') }}">
+                <img src="{{ asset('images/latar/flower2.png') }}">
             </div>
 
             <div class="p-3">
