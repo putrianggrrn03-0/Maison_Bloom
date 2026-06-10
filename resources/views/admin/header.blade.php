@@ -77,6 +77,60 @@
             background: var(--primary);
         }
 
+        /* ADMIN PROFILE */
+        .admin-profile {
+
+            padding: 25px 15px;
+
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+
+            margin-bottom: 15px;
+        }
+
+        /* AVATAR */
+        .admin-avatar {
+
+            width: 80px;
+            height: 80px;
+
+            margin: auto;
+
+            border-radius: 50%;
+
+            background: rgba(255, 255, 255, 0.15);
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 34px;
+
+            color: white;
+
+            backdrop-filter: blur(10px);
+
+            border: 2px solid rgba(255, 255, 255, 0.2);
+
+            box-shadow:
+                0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        /* NAMA ADMIN */
+        .admin-profile h5 {
+
+            color: white;
+
+            font-weight: 600;
+        }
+
+        /* ROLE */
+        .admin-profile small {
+
+            font-size: 13px;
+
+            letter-spacing: 0.4px;
+        }
+
         /* MAIN */
         .main-content {
             margin-left: var(--sidebar-width);
@@ -115,26 +169,58 @@
     <!-- SIDEBAR -->
     <div class="sidebar" id="sidebar">
         <h4>Admin Panel</h4>
+
+        <!-- ADMIN PROFILE -->
+        <div class="admin-profile text-center">
+
+            <div class="admin-avatar">
+
+                👤
+
+            </div>
+
+            <h5 class="mt-3 mb-1">
+
+                {{ Auth::user()->name }}
+
+            </h5>
+
+            <small class="text-light">
+
+                Administrator
+
+            </small>
+
+        </div>
+
         <a href="{{ route('admin.dashboard') }}" class="{{ request()->routeIs('admin.dashboard') ? 'active' : '' }}">
             <i class="bi bi-house"></i> Dashboard
-        </a>
-
-        <a href="{{ route('admin.user') }}" class="{{ request()->routeIs('admin.user') ? 'active' : '' }}">
-            <i class="bi bi-people"></i> User
         </a>
 
         <a href="{{ route('admin.product') }}" class="{{ request()->routeIs('admin.product') ? 'active' : '' }}">
             <i class="bi bi-box"></i> Produk
         </a>
 
-        <a href="{{ route('admin.transaction') }}"
-            class="{{ request()->routeIs('admin.transaction') ? 'active' : '' }}">
+        <a href="{{ route('admin.transaksi') }}" class="{{ request()->routeIs('admin.transaksi') ? 'active' : '' }}">
             <i class="bi bi-cart"></i> Transaksi
         </a>
 
-        <a href="{{ route('admin.report') }}" class="{{ request()->routeIs('admin.report') ? 'active' : '' }}">
-            <i class="bi bi-file-earmark"></i> Laporan
-        </a>
+         <!-- LOGOUT -->
+    <form action="{{ route('logout') }}"
+          method="POST"
+          class="mt-4 px-3">
+
+        @csrf
+
+        <button type="submit"
+                class="btn btn-danger w-100 rounded-pill">
+
+            <i class="bi bi-box-arrow-right"></i>
+            Logout
+
+        </button>
+
+    </form>
     </div>
 
 
@@ -147,8 +233,8 @@
     </script>
 
     <!-- CONTENT -->
-    <div class="main-container id="main">
-         @yield('content')
+    <div class="main-container id=" main">
+        @yield('content')
     </div>
 
     @include('admin.footer')

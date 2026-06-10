@@ -1,5 +1,12 @@
 @extends('user.header')
 @section('content')
+@if(session('success'))
+
+    <script>
+        alert("{{ session('success') }}");
+    </script>
+
+@endif
 
 <!-- HERO TEXT -->
 <section class="text-center mt-5">
@@ -66,14 +73,14 @@
             <!-- CARD -->
             <div class="col-md-3">
                 <div class="card shadow-sm h-100 border-0">
-                    <img src="{{ asset('images/latar/flower2.png') }}">
+                    <img src="{{ asset('images/produk/mawar.jpg') }}">
 
                     <div class="card-body text-center">
                         <h6 class="fw-semibold">Bouquet Mawar</h6>
                         <p class="text-muted small">
                             Representasi klasik dari perasaan yang tulus.
                         </p>
-                        <a href="#" class="btn btn-dark w-100 btn-sm">Detail</a>
+                        <a href="{{ route('user.product') }}" class="btn btn-dark w-100 btn-sm">Detail</a>
                     </div>
                 </div>
             </div>
@@ -81,14 +88,14 @@
             <!-- CARD -->
             <div class="col-md-3">
                 <div class="card shadow-sm h-100 border-0">
-                    <img src="{{ asset('images/latar/flower2.png') }}">
+                    <img src="{{ asset('images/produk/money.jpg') }}">
 
                     <div class="card-body text-center">
-                        <h6 class="fw-semibold">Bouquet Tulip</h6>
+                        <h6 class="fw-semibold">Bouquet Money</h6>
                         <p class="text-muted small">
-                            Sederhana, hangat, dan penuh makna.
+                            Hadiah unik dan mewah yang memadukan bunga cantik dengan nilai istimewa dalam satu buket.
                         </p>
-                        <a href="#" class="btn btn-dark w-100 btn-sm">Detail</a>
+                        <a href="{{ route('user.product') }}" class="btn btn-dark w-100 btn-sm">Detail</a>
                     </div>
                 </div>
             </div>
@@ -96,29 +103,29 @@
             <!-- CARD -->
             <div class="col-md-3">
                 <div class="card shadow-sm h-100 border-0">
-                    <img src="{{ asset('images/latar/flower2.png') }}">
+                    <img src="{{ asset('images/produk/fresh.jpg') }}">
+
+                    <div class="card-body text-center">
+                        <h6 class="fw-semibold">Bouquet Fresh</h6>
+                        <p class="text-muted small">
+                            Rangkaian bunga segar dengan nuansa natural yang menghadirkan kesan manis dan menenangkan.
+                        </p>
+                        <a href="{{ route('user.product') }}" class="btn btn-dark w-100 btn-sm">Detail</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD -->
+            <div class="col-md-3">
+                <div class="card shadow-sm h-100 border-0">
+                    <img src="{{ asset('images/produk/mix.jpg') }}">
 
                     <div class="card-body text-center">
                         <h6 class="fw-semibold">Bouquet Mix</h6>
                         <p class="text-muted small">
-                            Perpaduan warna yang memberi kesan hidup.
+                            Kombinasi berbagai bunga pilihan dengan warna harmonis untuk setiap momen spesial.
                         </p>
-                        <a href="#" class="btn btn-dark w-100 btn-sm">Detail</a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- CARD -->
-            <div class="col-md-3">
-                <div class="card shadow-sm h-100 border-0">
-                    <img src="{{ asset('images/latar/flower2.png') }}">
-
-                    <div class="card-body text-center">
-                        <h6 class="fw-semibold">Bouquet Premium</h6>
-                        <p class="text-muted small">
-                            Dirancang untuk momen yang benar-benar berarti.
-                        </p>
-                        <a href="#" class="btn btn-dark w-100 btn-sm">Detail</a>
+                        <a href="{{ route('user.product') }}" class="btn btn-dark w-100 btn-sm">Detail</a>
                     </div>
                 </div>
             </div>

@@ -39,14 +39,14 @@
             <div class="col-md-6 col-lg-3">
                 <div class="collection-card">
                     <div class="collection-img">
-                        <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9" alt="bouquet">
+                        <img src="{{ asset('images/produk/mawar.jpg') }}" alt="bouquet">
                         <div class="collection-overlay">
-                            <a href="#" class="btn btn-light">View Details</a>
+                            <a href="{{ route('login') }}" class="btn btn-light">View Details</a>
                         </div>
                     </div>
                     <div class="collection-info">
-                        <h6>Soft Pink Romance</h6>
-                        <p>Rp 350.000</p>
+                        <h6>Rose Collection</h6>
+                        <p>Elegant roses for romantic and special moments.</p>
                     </div>
                 </div>
             </div>
@@ -55,14 +55,14 @@
             <div class="col-md-6 col-lg-3">
                 <div class="collection-card">
                     <div class="collection-img">
-                        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9" alt="bouquet">
+                        <img src="{{ asset('images/produk/money.jpg') }}" alt="bouquet">
                         <div class="collection-overlay">
-                            <a href="#" class="btn btn-light">View Details</a>
+                            <a href="{{ route('login') }}" class="btn btn-light">View Details</a>
                         </div>
                     </div>
                     <div class="collection-info">
-                        <h6>Golden Sunset Roses</h6>
-                        <p>Rp 420.000</p>
+                        <h6>Money Bouquet</h6>
+                        <p>Luxury cash bouquets crafted for unforgettable gifts.</p>
                     </div>
                 </div>
             </div>
@@ -71,14 +71,14 @@
             <div class="col-md-6 col-lg-3">
                 <div class="collection-card">
                     <div class="collection-img">
-                        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="bouquet">
+                        <img src="{{ asset('images/produk/fresh.jpg') }}" alt="bouquet">
                         <div class="collection-overlay">
-                            <a href="#" class="btn btn-light">View Details</a>
+                            <a href="{{ route('login') }}" class="btn btn-light">View Details</a>
                         </div>
                     </div>
                     <div class="collection-info">
-                        <h6>White Elegance</h6>
-                        <p>Rp 390.000</p>
+                        <h6>Fresh Blooms</h6>
+                        <p>Fresh blooms with natural beauty and soft elegance.</p>
                     </div>
                 </div>
             </div>
@@ -87,20 +87,20 @@
             <div class="col-md-6 col-lg-3">
                 <div class="collection-card">
                     <div class="collection-img">
-                        <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2" alt="bouquet">
+                        <img src="{{ asset('images/produk/mix.jpg') }}" alt="bouquet">
                         <div class="collection-overlay">
-                            <a href="#" class="btn btn-light">View Details</a>
+                            <a href="{{ route('login') }}" class="btn btn-light">View Details</a>
                         </div>
                     </div>
                     <div class="collection-info">
-                        <h6>Luxury Blush Bloom</h6>
-                        <p>Rp 450.000</p>
+                        <h6>Mix Flower</h6>
+                        <p>Beautiful mixed flowers for every joyful occasion.</p>
                     </div>
                 </div>
             </div>
         </div>
         <div class="btn-collection d-flex justify-content-center mt-5">
-            <a href="user/register.php" class="btn btn-gold">More Collection</a>
+            <a href="{{ route('login') }}" class="btn btn-gold">More Collection</a>
         </div>
     </div>
 </section>

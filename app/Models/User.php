@@ -4,6 +4,8 @@ namespace App\Models;
 
 // use Illuminate\Contracts\Auth\MustVerifyEmail;
 use Database\Factories\UserFactory;
+use App\Models\Keranjang;
+use App\Models\Pesanan;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\Hidden;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
@@ -28,5 +30,17 @@ class User extends Authenticatable
             'email_verified_at' => 'datetime',
             'password' => 'hashed',
         ];
+    }
+
+     // RELASI KE KERANJANG
+    public function keranjang()
+    {
+        return $this->hasOne(Keranjang::class);
+    }
+
+    // RELASI KE PESANAN
+    public function pesanan()
+    {
+        return $this->hasMany(Pesanan::class);
     }
 }

@@ -457,16 +457,71 @@
 
             <!-- PROFILE -->
             <ul class="navbar-nav">
-                <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
-                        👤 Putri
-                    </a>
 
-                    <ul class="dropdown-menu dropdown-menu-end">
-                        <li><a class="dropdown-item" href="{{ url('/user/profil') }}">Profil</a></li>
-                        <li><a class="dropdown-item text-danger" href="#">Logout</a></li>
-                    </ul>
-                </li>
+                @auth
+
+                    <!-- JIKA SUDAH LOGIN -->
+                    <li class="nav-item dropdown">
+
+                        <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+
+                            👤 {{ Auth::user()->name }}
+
+                        </a>
+
+                        <ul class="dropdown-menu dropdown-menu-end">
+
+                            <li>
+
+                                <a class="dropdown-item" href="{{ url('/user/profil') }}">
+
+                                    Profil
+
+                                </a>
+
+                            </li>
+
+                            <li>
+
+                                <form action="{{ route('logout') }}" method="POST">
+
+                                    @csrf
+
+                                    <button type="submit" class="dropdown-item text-danger">
+
+                                        Logout
+
+                                    </button>
+
+                                </form>
+
+                            </li>
+
+                        </ul>
+
+                    </li>
+
+                @else
+
+                    <!-- JIKA BELUM LOGIN -->
+                    <li class="nav-item d-flex gap-2">
+
+                        <a href="{{ route('login') }}" class="btn btn-outline-dark btn-sm rounded-pill px-3">
+
+                            Login
+
+                        </a>
+
+                        <a href="{{ route('register') }}" class="btn btn-dark btn-sm rounded-pill px-3">
+
+                            Register
+
+                        </a>
+
+                    </li>
+
+                @endauth
+
             </ul>
 
         </div>
@@ -479,7 +534,7 @@
 
     @include('user.footer')
     <!-- SCRIPT -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 

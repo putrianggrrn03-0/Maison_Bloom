@@ -14,7 +14,7 @@ return new class extends Migration
          Schema::create('detail_pesanan', function (Blueprint $table) {
         $table->id();
         $table->foreignId('pesanan_id')->constrained('pesanan')->onDelete('cascade');
-        $table->foreignId('products_id')->constrained('products')->onDelete('cascade');
+        $table->foreignId('product_id')->constrained('products')->onDelete('cascade');
         $table->integer('jumlah');
         $table->integer('harga');
         $table->timestamps();
